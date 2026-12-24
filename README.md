@@ -5,7 +5,7 @@
 **Capstone Project - Professional Certificate in Data Analytics (Imperial College Business School)**  
 Author: _Aishwarya Singh_
 
-[🚀 Live Project Site](https://aishwaryasingh51.github.io/Predict-Podcast-Listening-Time/)
+[🚀 Live Project Site](https://ohmygodjim.github.io/Predict-Podcast-Listening-Time/)
 
 </div>
 
@@ -80,7 +80,7 @@ scikit-learn
 Clone & explore:
 
 ```bash
-git clone https://github.com/aishwaryasingh51/Predict-Podcast-Listening-Time.git
+git clone https://github.com/ohmygodjim/Predict-Podcast-Listening-Time.git
 cd Predict-Podcast-Listening-Time
 python -m venv .venv && source .venv/bin/activate  # (macOS / Linux)
 pip install -r requirements.txt  # if created
